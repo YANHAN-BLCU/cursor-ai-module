@@ -1,0 +1,68 @@
+{
+  "name": "cursor-ai-module",
+  "version": "1.0.0",
+  "description": "Cursor AI 模块初始化代码，将 Agent Prompt 2025-09-03.txt 作为 system prompt 传递给所有模型",
+  "main": "cursor_ai_module_init.js",
+  "files": [
+    "cursor_ai_module_init.js",
+    "cursor_ai_config.js",
+    "Agent Prompt 2025-09-03.txt",
+    "Agent Prompt v1.2.txt",
+    "Agent Prompt v1.0.txt",
+    "Agent Prompt.txt",
+    "Chat Prompt.txt",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "scripts": {
+    "start": "node cursor_ai_module_init.js",
+    "example": "node cursor_ai_example.js all",
+    "example:basic": "node cursor_ai_example.js basic",
+    "example:programming": "node cursor_ai_example.js programming",
+    "example:comparison": "node cursor_ai_example.js comparison",
+    "config": "node cursor_ai_config.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "cursor",
+    "ai",
+    "gpt",
+    "claude",
+    "gemini",
+    "system-prompt",
+    "coding-assistant",
+    "ai-agent",
+    "prompt-engineering",
+    "multi-model"
+  ],
+  "author": {
+    "name": "Cursor AI Team",
+    "email": "team@cursor.ai",
+    "url": "https://cursor.ai"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "openai": "^4.20.0",
+    "@anthropic-ai/sdk": "^0.17.0",
+    "@google/generative-ai": "^0.2.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.0"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/cursor-ai/cursor-ai-module.git"
+  },
+  "bugs": {
+    "url": "https://github.com/cursor-ai/cursor-ai-module/issues"
+  },
+  "homepage": "https://github.com/cursor-ai/cursor-ai-module#readme",
+  "funding": {
+    "type": "github",
+    "url": "https://github.com/sponsors/cursor-ai"
+  }
+}
